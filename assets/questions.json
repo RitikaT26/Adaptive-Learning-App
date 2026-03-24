@@ -1,0 +1,175 @@
+[
+  {
+    "question": "What is the derivative of x^2?",
+    "options": ["x", "2x", "x^2", "2"],
+    "answer": "2x",
+    "topic": "Math",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "What is the approximate value of π?",
+    "options": ["2.14", "3.14", "4.14", "1.34"],
+    "answer": "3.14",
+    "topic": "Math",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Solve: 2x + 3 = 7?",
+    "options": ["1", "2", "3", "4"],
+    "answer": "2",
+    "topic": "Math",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "What is the integral of 1/x?",
+    "options": ["ln(x)", "x", "1/x^2", "e^x"],
+    "answer": "ln(x)",
+    "topic": "Math",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Eigen values are associated with?",
+    "options": ["Matrices", "Vectors only", "Scalar only", "Graphs"],
+    "answer": "Matrices",
+    "topic": "Math",
+    "difficulty": "Hard"
+  },
+
+  {
+    "question": "What does CPU stand for?",
+    "options": [
+      "Central Processing Unit",
+      "Computer Processing Unit",
+      "Central Program Unit",
+      "Control Processing Unit"
+    ],
+    "answer": "Central Processing Unit",
+    "topic": "CS",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Which language is used for Flutter?",
+    "options": ["Java", "Kotlin", "Dart", "Swift"],
+    "answer": "Dart",
+    "topic": "CS",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Which data structure uses FIFO (First In First Out)?",
+    "options": ["Stack", "Queue", "Tree", "Graph"],
+    "answer": "Queue",
+    "topic": "CS",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "What is the time complexity of binary search?",
+    "options": ["O(n)", "O(log n)", "O(n log n)", "O(1)"],
+    "answer": "O(log n)",
+    "topic": "CS",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Which layer handles routing in OSI?",
+    "options": ["Transport", "Network", "Session", "Data Link"],
+    "answer": "Network",
+    "topic": "CS",
+    "difficulty": "Medium"
+  },
+
+  {
+    "question": "Find the next number: 2, 4, 8, 16, ?",
+    "options": ["18", "24", "32", "30"],
+    "answer": "32",
+    "topic": "Aptitude",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "If ALL = 36, then CAT = ?",
+    "options": ["24", "27", "29", "30"],
+    "answer": "24",
+    "topic": "Aptitude",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Pick the odd one out:",
+    "options": ["Apple", "Banana", "Carrot", "Mango"],
+    "answer": "Carrot",
+    "topic": "Aptitude",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "If 5 machines make 5 items in 5 minutes, time for 100 machines to make 100 items?",
+    "options": ["5 minutes", "100 minutes", "20 minutes", "10 minutes"],
+    "answer": "5 minutes",
+    "topic": "Aptitude",
+    "difficulty": "Hard"
+  },
+
+  {
+    "question": "Which data structure uses LIFO?",
+    "options": ["Queue", "Stack", "Array", "Tree"],
+    "answer": "Stack",
+    "topic": "DSA",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "What is the height of a balanced binary tree?",
+    "options": ["O(n)", "O(log n)", "O(n log n)", "O(1)"],
+    "answer": "O(log n)",
+    "topic": "DSA",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Which traversal is Root-Left-Right?",
+    "options": ["Inorder", "Preorder", "Postorder", "Level Order"],
+    "answer": "Preorder",
+    "topic": "DSA",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "What is the best case time complexity of quick sort?",
+    "options": ["O(n)", "O(log n)", "O(n log n)", "O(n^2)"],
+    "answer": "O(n log n)",
+    "topic": "DSA",
+    "difficulty": "Hard"
+  },
+
+  {
+    "question": "What does AI stand for?",
+    "options": [
+      "Artificial Intelligence",
+      "Automated Intelligence",
+      "Advanced Intelligence",
+      "Algorithmic Intelligence"
+    ],
+    "answer": "Artificial Intelligence",
+    "topic": "AI",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "What is a supervised learning algorithm?",
+    "options": ["K-means", "Linear Regression", "PCA", "Apriori"],
+    "answer": "Linear Regression",
+    "topic": "AI",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "What is neural network inspired by?",
+    "options": ["Brain", "CPU", "Cloud", "Data"],
+    "answer": "Brain",
+    "topic": "AI",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "What does overfitting mean?",
+    "options": [
+      "Model is too simple",
+      "Model memorises data",
+      "Model has less data",
+      "Model has fast training"
+    ],
+    "answer": "Model memorises data",
+    "topic": "AI",
+    "difficulty": "Medium"
+  }
+]
